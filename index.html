@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Modern Chat UI</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="h-screen bg-gradient-to-br from-slate-900 via-slate-800 to-slate-900 flex items-center justify-center">
+
+  <!-- Chat Card -->
+  <div class="w-full max-w-md h-[90vh] rounded-2xl bg-white/10 backdrop-blur-xl border border-white/20 shadow-2xl flex flex-col overflow-hidden">
+
+    <!-- Header -->
+    <div class="flex items-center justify-between px-5 py-4 bg-white/5 border-b border-white/10">
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-full bg-gradient-to-r from-teal-400 to-cyan-400 flex items-center justify-center text-slate-900 font-bold">
+          A
+        </div>
+        <div>
+          <h2 class="text-white font-semibold">Aiden Brooks</h2>
+          <p class="text-xs text-teal-300">Active now</p>
+        </div>
+      </div>
+      <span class="text-white/70 text-xl">☰</span>
+    </div>
+
+    <!-- Messages -->
+    <div class="flex-1 p-5 space-y-6 overflow-y-auto">
+
+      <!-- Incoming -->
+      <div class="flex items-start gap-3">
+        <div class="w-8 h-8 rounded-full bg-teal-400 text-slate-900 font-bold flex items-center justify-center">
+          A
+        </div>
+        <div class="bg-white/15 text-white px-4 py-3 rounded-2xl rounded-tl-none max-w-xs text-sm">
+          Hey 👋  
+          Did you finish the new UI?
+        </div>
+      </div>
+
+      <!-- Outgoing -->
+      <div class="flex justify-end">
+        <div class="bg-gradient-to-r from-teal-400 to-cyan-400 text-slate-900 px-4 py-3 rounded-2xl rounded-tr-none max-w-xs text-sm font-medium">
+          Yes! Just redesigned everything ✨  
+          Looks way cleaner now.
+        </div>
+      </div>
+
+      <!-- Incoming -->
+      <div class="flex items-start gap-3">
+        <div class="w-8 h-8 rounded-full bg-teal-400 text-slate-900 font-bold flex items-center justify-center">
+          A
+        </div>
+        <div class="bg-white/15 text-white px-4 py-3 rounded-2xl rounded-tl-none max-w-xs text-sm">
+          Love the colors already 😍
+        </div>
+      </div>
+
+      <!-- Outgoing -->
+      <div class="flex justify-end">
+        <div class="bg-gradient-to-r from-teal-400 to-cyan-400 text-slate-900 px-4 py-3 rounded-2xl rounded-tr-none max-w-xs text-sm font-medium">
+          I’ll push it to GitHub today 🚀
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Input -->
+    <div class="p-4 border-t border-white/10 bg-white/5">
+      <div class="flex items-center gap-3">
+        <input
+          type="text"
+          placeholder="Type your message..."
+          class="flex-1 bg-white/10 text-white placeholder-white/50 px-4 py-3 rounded-full focus:outline-none focus:ring-2 focus:ring-teal-400"
+        />
+        <button class="bg-gradient-to-r from-teal-400 to-cyan-400 text-slate-900 px-5 py-3 rounded-full font-semibold hover:scale-105 transition">
+          ➤
+        </button>
+      </div>
+    </div>
+
+  </div>
+
+</body>
+</html>
